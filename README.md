@@ -8,7 +8,7 @@
 
 ---
 
-I'm a **Computer Engineering** undergraduate at the **Faculty of Computer Science, Universitas Brawijaya**. I build end-to-end systems where silicon meets intelligence, bridging **Embedded AI**, **Computer Vision**, **secure IoT hardware**, and **automated infrastructure** from sensor to production.
+I'm a **Computer Engineering** undergraduate at the **Faculty of Computer Science, Brawijaya University**. I build end-to-end systems where silicon meets intelligence, bridging **Embedded AI**, **Computer Vision**, **secure IoT hardware**, and **automated infrastructure** from sensor to production.
 
 ---
 
