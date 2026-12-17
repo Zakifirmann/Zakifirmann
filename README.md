@@ -2,7 +2,7 @@
 
 # Muhammad Zaki Firmansyah (`@Zakifirmann`)
 
-### Computer Engineering Undergraduate · Embedded AI, Computer Vision & Systems Infrastructure
+### Computer Engineering Undergraduate · IoT, Embedded AI, Computer Vision & Systems Infrastructure
 
 </div>
 
